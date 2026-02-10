@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Krishna Stores</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f4f6f8;
+    }
+
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 18px;
+      text-align: center;
+      font-size: 26px;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #2563eb, #06b6d4);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      margin: 0;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    .cta-btn {
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #22c55e;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    .section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      width: 220px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .price {
+      color: green;
+      font-size: 20px;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    .reviews {
+      background: #e2e8f0;
+    }
+
+    .review-box {
+      max-width: 500px;
+      margin: 10px auto;
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .contact {
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 18px;
+      margin: 10px;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .call { background: #22c55e; }
+    .whatsapp { background: #25D366; }
+
+  </style>
+</head>
+<body>
+
+<header>
+  Krishna Stores 📱
+</header>
+
+<section class="hero">
+  <h1>Best Mobile Deals in Town</h1>
+  <p>Latest Smartphones at Lowest Prices 🔥</p>
+  <a href="tel:9876543210" class="cta-btn">Call Now</a>
+</section>
+
+<section class="section">
+  <h2>Top Selling Phones</h2>
+
+  <div class="products">
+    <div class="card">
+      <img src="https://via.placeholder.com/200">
+      <h3>iPhone 13</h3>
+      <p class="price">₹45,000</p>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/200">
+      <h3>Samsung S22</h3>
+      <p class="price">₹38,000</p>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/200">
+      <h3>OnePlus 11</h3>
+      <p class="price">₹42,000</p>
+    </div>
+  </div>
+</section>
+
+<section class="section reviews">
+  <h2>Customer Reviews ⭐</h2>
+
+  <div class="review-box">
+    "Best mobile shop! Great prices and fast service."
+  </div>
+
+  <div class="review-box">
+    "Bought my iPhone from here. Totally satisfied!"
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Contact Krishna Stores</h2>
+  <p>Main Market, Your City</p>
+
+  <a href="tel:9876543210" class="btn call">📞 Call</a>
+  <a href="https://wa.me/919876543210" class="btn whatsapp">💬 WhatsApp</a>
+</section>
+
+</body>
+</html>
+
